@@ -33,10 +33,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'yarn'
+          cache: 'npm'
 
       - name: Install dependencies
-        run: yarn install --frozen-lockfile
+        run: npm ci
 
       - name: Generate Prisma client
         run: npx prisma generate
@@ -44,12 +44,12 @@ jobs:
           DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/wallet_test?schema=public"
 
       - name: Run linter
-        run: yarn lint
+        run: npm run lint
 
       - name: Build project
-        run: yarn build
+        run: npm run build
 
       - name: Run unit tests
-        run: yarn test
+        run: npm test
         env:
           DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/wallet_test?schema=public"
