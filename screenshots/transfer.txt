@@ -1,0 +1,3 @@
+curl -s -X POST http://localhost:3010/graphql \
+  -H "Content-Type: application/json" \
+  -d '{"query":"mutation { transfer(input: { fromAccountId: \"7570745e-65ed-4287-a43d-008556504a69\", toAccountId: \"7d5bcb3a-7a67-4c18-b701-ec0b690c486d\", amount: 500, idempotencyKey: \"transfer-001\" }) { id amount createdAt } }"}' | python3 -m json.tool

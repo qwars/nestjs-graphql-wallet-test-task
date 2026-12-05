@@ -1,0 +1,3 @@
+curl -s -X POST http://localhost:3010/graphql \
+  -H "Content-Type: application/json" \
+  -d '{"query":"query { alice: user(input: { name: \"Alice\" }) { name accounts { currency balance } } bob: user(input: { name: \"Bob\" }) { name accounts { currency balance } } }"}' | python3 -m json.tool

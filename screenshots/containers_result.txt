@@ -1,0 +1,4 @@
+NAME                                    IMAGE                                                                     COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+nestjs-graphql-wallet-test-task-app-1   sha256:5a6eeb8151d30df9204a7043f4236c9f017a34261087f9bac99e6f1c82396a2c   "docker-entrypoint.s…"   app       40 minutes ago   Up 40 minutes             0.0.0.0:3010->3000/tcp, [::]:3010->3000/tcp
+nestjs-graphql-wallet-test-task-db-1    postgres:15-alpine                                                        "docker-entrypoint.s…"   db        40 minutes ago   Up 40 minutes (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+nestjs-graphql-wallet-test-task-web-1   sha256:fc00021cbc23273bbe15fba1f033e01a2e693f905bd756dfb59cf9da90d3097c   "/docker-entrypoint.…"   web       36 minutes ago   Up 36 minutes             0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
