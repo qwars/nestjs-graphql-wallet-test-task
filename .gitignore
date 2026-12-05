@@ -1,0 +1,42 @@
+# Зависимости
+node_modules/
+
+# Артефакты сборки
+dist/
+*.tsbuildinfo
+
+# Скомпилированные артефакты (ts-node запускает .ts напрямую)
+prisma/seed.js
+prisma/seed.d.ts
+prisma/seed.js.map
+vitest.config.js
+vitest.config.d.ts
+vitest.config.js.map
+vitest.config.e2e.js
+vitest.config.e2e.d.ts
+vitest.config.e2e.js.map
+
+# Локальные конфиги и кэши
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (на всякий случай)
+postgres_data/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
